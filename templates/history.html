@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NASA APOD History</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Search History</h1>
+    <a href="/templates/index.html">Back</a>
+    <ul>
+        {% for title, url, explanation, date in records %}
+            <li>
+                <b>{{ title }}</b> ({{ date }}) <br>
+                <img src="{{ url }}" alt="NASA Image" width="250"><br>
+                {{ explanation[:200] }}...<br><br>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

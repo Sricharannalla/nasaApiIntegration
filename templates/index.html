@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NASA API INTEGRATION</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>NASA Astronomy Picture of the Day</h1>
+    <form method="POST">
+        <label>Enter Date (YYYY-MM-DD):</label>
+        <input type="text" name="date">
+        <button type="submit">Get Picture</button>
+    </form>
+
+    {% if apod %}
+        <h2>{{ apod.title }} ({{ apod.date }})</h2>
+        <img src="{{ apod.url }}" alt="NASA Image" width="500"><br>
+        <p>{{ apod.explanation }}</p>
+    {% endif %}
+
+    <br>
+    <a href="/templates/history.html">History</a>
+</body>
+</html>

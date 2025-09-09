@@ -1,0 +1,25 @@
+# 🚀 NASA APOD Flask Demo
+
+This is a simple **Flask + SQLite3** demo project that integrates with the **NASA Astronomy Picture of the Day (APOD) API**.  
+It allows users to enter a date, fetch the NASA APOD image/video, save it to the database, and view their history.
+
+---
+
+## 📌 Features
+- Search NASA APOD by date (YYYY-MM-DD)
+- Display the image or video with explanation
+- Save results in **SQLite3 database**
+- View previously fetched results in a **history page**
+- Responsive UI with modern styling
+
+---
+
+## ⚙️ Tech Stack
+- **Backend:** Flask (Python)
+- **Database:** SQLite3
+- **Frontend:** HTML, Jinja2, CSS
+- **API:** NASA APOD API (https://api.nasa.gov/)
+
+---
+
+## 📂 Project Structure
