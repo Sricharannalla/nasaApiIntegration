@@ -23,3 +23,25 @@ It allows users to enter a date, fetch the NASA APOD image/video, save it to the
 ---
 
 ## 📂 Project Structure
+nasa-api-integration/
+│── app.py # Flask backend
+│── templates/
+│ ├── index.html # Main search page
+│ ├── history.html # History page
+│── static/
+│ └── style.css # Styling
+│── nasa.db # SQLite database (auto-created)
+│── README.md # Project documentation
+
+
+---
+
+📊 Data Flow (Input → Process → Output)
+
+Input → User enters a date (YYYY-MM-DD) in the form.
+
+Process → Flask calls the NASA APOD API with the selected date.
+
+Database → Response (title, URL, explanation) is stored in SQLite3.
+
+Output → The result is shown on the page, and user can check their history anytime.
